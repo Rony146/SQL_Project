@@ -1,11 +1,11 @@
-# 📘 SQL Practice Book Project
+📘 SQL Practice Book Project
 
 This repository contains a collection of **SQL queries, exercises, and solutions** based on real-world database problems.  
 It serves as a practice book for anyone learning or revising SQL concepts.
 
 ---
 
-## 🚀 Features
+Features:
 - Covers **basic to advanced SQL queries**
 - Includes:
   - `CREATE TABLE`, `INSERT`, and data setup scripts
@@ -16,8 +16,7 @@ It serves as a practice book for anyone learning or revising SQL concepts.
 - Beginner-friendly and easy to follow
 
 ---
-
-## 📂 Project Structure
+📂 Project Structure
 SQL-Book-Project/
 │── datasets/ # CSV or SQL files with sample data
 │── queries/ # SQL practice queries (basic → advanced)
